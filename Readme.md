@@ -6,9 +6,11 @@ Theme: Modern fashion e-commerce site featuring Black Friday promotions, product
 
 <img width="1365" height="635" alt="Screenshot 2026-11-27 224150" src="https://github.com/user-attachments/assets/18308aa2-6798-44d0-979f-72efb14f454c" />
 
-<img width="1470" height="768" alt="Screenshot 2025-11-29 at 4 39 26 PM" src="https://github.com/user-attachments/assets/29a8e096-499d-48b4-b43d-eac2733d929a" />
+<img width="1363" height="630" alt="Screenshot 2026-11-27 224217" src="https://github.com/user-attachments/assets/024eaa15-25d8-48bd-841a-407ea23b075b" />
 
-<img width="1470" height="782" alt="Screenshot 2025-11-29 at 4 39 53 PM" src="https://github.com/user-attachments/assets/e48d7007-1909-4640-9a34-874f39854fb7" />
+<img width="1365" height="638" alt="Screenshot 2026-11-27 224248" src="https://github.com/user-attachments/assets/777d491a-a482-4881-8af8-e17497360e6d" />
+
+<img width="1365" height="630" alt="Screenshot 2026-11-27 224311" src="https://github.com/user-attachments/assets/02dbd251-83c2-407a-ab01-ef3ad2976dd8" />
 
 
 ## Sections Implemented
