@@ -4,7 +4,7 @@ Theme: Modern fashion e-commerce site featuring Black Friday promotions, product
 
 ## THE FINAL OUTPUT :
 
-<img width="1470" height="878" alt="Screenshot 2025-11-29 at 4 39 14 PM" src="https://github.com/user-attachments/assets/5d06c8df-5c73-479b-856d-844b7702fbb3" />
+<img width="1365" height="635" alt="Screenshot 2026-11-27 224150" src="https://github.com/user-attachments/assets/18308aa2-6798-44d0-979f-72efb14f454c" />
 
 <img width="1470" height="768" alt="Screenshot 2025-11-29 at 4 39 26 PM" src="https://github.com/user-attachments/assets/29a8e096-499d-48b4-b43d-eac2733d929a" />
 
